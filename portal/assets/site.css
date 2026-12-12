@@ -124,3 +124,9 @@ html{scroll-padding-top:94px}
 }
 .form-link p{margin-bottom:4px}
 .form-link .more{display:inline-flex;align-items:center;min-height:44px}
+.office-hero>img{object-position:center 62%}
+.office-hero .wrap{padding-bottom:clamp(90px,10vw,138px)}
+.office-credit{position:absolute;bottom:16px;right:max(16px,calc((100% - var(--page))/2));font-size:12px;color:#ede9e0;background:#111817d9;padding:5px 9px;border-radius:4px}
+.image-credit{display:block;font-size:11px;color:var(--muted)}
+.legal{grid-template-columns:minmax(0,max-content) repeat(3,max-content) minmax(42px,1fr)}
+@media(max-width:700px){.legal{grid-template-columns:none}.office-hero>img{object-position:62% center}}
